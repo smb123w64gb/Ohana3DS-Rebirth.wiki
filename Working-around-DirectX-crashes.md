@@ -1,0 +1,3 @@
+If running Ohana3DS-Rebirth results in an error about DirectX, even though the DLL files are in the same library, install the DirectX June 2010 SDK from https://www.microsoft.com/en-us/download/details.aspx?id=6812 and recompile yourself in order to get rid of the error. You may need to uninstall Visual C++ 2010 before installing this version of directX, as the directX installer will error if they are present.
+
+-@hlixed
